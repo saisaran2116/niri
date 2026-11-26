@@ -10,7 +10,7 @@ const shown = (selector) => page.getByText(selector, { exact: false }).first().w
 
 try {
   await page.goto(base);
-  await page.getByRole("heading", { name: /The delivery, frame by frame/ }).waitFor();
+  await page.getByRole("heading", { name: /Your delivery,/ }).waitFor();
   if (process.env.BOWLER_SCREENSHOT_DIR) await page.screenshot({ path: `${process.env.BOWLER_SCREENSHOT_DIR}/bowler-home.png` });
   await page.getByRole("link", { name: "Try an example" }).click();
   await page.getByRole("button", { name: "Play clip" }).waitFor();

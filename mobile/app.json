@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Niri",
+    "slug": "niri",
+    "icon": "./assets/niri-icon.png",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#fcf6f1"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.niri.review"
+    },
+    "android": {
+      "package": "com.niri.review"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-video",
+      "expo-font"
+    ]
+  }
+}

@@ -188,18 +188,18 @@ export function Analyzer({ openExample }: { openExample: boolean }) {
         requestAnimationFrame(() => reportButton.current?.focus());
       }} />}
       <div hidden={coachPreview !== null}>
-      <div className="mb-5 flex flex-wrap items-end justify-between gap-4 border-b border-base-300 pb-5">
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-mono text-xs font-semibold uppercase text-primary">Single delivery</p>
+
           <h1 className="mt-2 font-display text-6xl leading-none sm:text-7xl">Review studio</h1>
-          <p className="mt-2 text-pretty text-base-content/75">Step through the clip, then record what you see.</p>
+          <p className="mt-2 text-pretty text-base-content/75">Choose one clip, then mark arm horizontal and ball release.</p>
         </div>
         <span className="flex items-center gap-2 text-sm text-base-content/75"><LockKeyhole size={15} /> Stays on this device</span>
       </div>
-      <nav aria-label="Review sections" className="mb-5 flex flex-wrap gap-x-4 gap-y-2 text-sm sm:gap-x-6">
+      <nav aria-label="Review sections" className="mb-6 grid grid-cols-2 gap-px border-y border-base-300 bg-base-300 text-sm sm:grid-cols-4">
         {[["01", "Clip", "clip-editor"], ["02", "Action result", "action-result"], ["03", "Check-in", "check-in"], ["04", "Technique", "technique"]].map(([number, name, id]) => (
-          <a key={id} href={`#${id}`} className="inline-flex min-h-9 items-center gap-1.5 font-semibold hover:underline">
-            <span className="font-mono text-xs text-primary">{number}</span>{name}
+          <a key={id} href={`#${id}`} className="inline-flex min-h-11 items-center gap-3 bg-base-200 px-4 font-bold hover:bg-base-100">
+            <span className="flex size-6 items-center justify-center rounded-full bg-base-100 font-mono text-xs text-primary">{number}</span>{name}
           </a>
         ))}
       </nav>
@@ -250,9 +250,9 @@ export function Analyzer({ openExample }: { openExample: boolean }) {
                     role={draft ? "button" : undefined} aria-hidden={!draft} tabIndex={draft ? 0 : undefined}
                     aria-label={draft ? `Place ${currentJoint}. Arrow keys move the crosshair. Enter places the point.` : undefined}
                     onPointerDown={onOverlayPointer} onKeyDown={onOverlayKey}>
-                    <polyline points={points.map((p) => `${p.x},${p.y}`).join(" ")} fill="none" stroke="#d5ff68" strokeWidth="3" vectorEffect="non-scaling-stroke" />
-                    {points.map((p, i) => <circle key={joints[i]} cx={p.x} cy={p.y} r={dimensions.width / 135} fill="#d5ff68" stroke="#121b13" strokeWidth="2" vectorEffect="non-scaling-stroke" />)}
-                    {draft && <circle cx={cursor.x} cy={cursor.y} r={dimensions.width / 80} fill="none" stroke="#d5ff68" strokeWidth="2" vectorEffect="non-scaling-stroke" />}
+                    <polyline points={points.map((p) => `${p.x},${p.y}`).join(" ")} fill="none" stroke="#ffb5a5" strokeWidth="3" vectorEffect="non-scaling-stroke" />
+                    {points.map((p, i) => <circle key={joints[i]} cx={p.x} cy={p.y} r={dimensions.width / 135} fill="#ffb5a5" stroke="#48151e" strokeWidth="2" vectorEffect="non-scaling-stroke" />)}
+                    {draft && <circle cx={cursor.x} cy={cursor.y} r={dimensions.width / 80} fill="none" stroke="#ffb5a5" strokeWidth="2" vectorEffect="non-scaling-stroke" />}
                   </svg>}
                 </div>
               </div>
@@ -335,7 +335,7 @@ export function Analyzer({ openExample }: { openExample: boolean }) {
               </>}
               {clip.isExample ? <p className="text-xs text-base-content/75"><a className="link" href={example.source}>{example.credit}</a> · <a className="link" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · cropped and muted</p>
                 : <button className="btn btn-ghost btn-sm w-fit" onClick={() => openClip(demo)}><Clapperboard size={15} /> Open practice example</button>}
-            </> : <div className="rounded-box border border-dashed border-base-300 bg-base-100 p-5 sm:p-8">
+            </> : <div className="rounded-box bg-base-100 p-5 sm:py-12 sm:px-8">
               <p className="font-display text-4xl leading-none">Choose a clip to start</p>
               <p className="mt-2 text-pretty text-sm text-base-content/80">Use a side-on clip of one delivery. MP4, WebM or MOV, up to 30 seconds and 100 MB.</p>
               <div className="mt-5 flex flex-wrap gap-2">

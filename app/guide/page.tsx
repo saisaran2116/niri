@@ -15,10 +15,10 @@ const filming = [
 export default function GuidePage() {
   return (
     <main id="main" className="mx-auto w-full max-w-7xl px-5 pb-16 pt-9 sm:px-8 sm:pt-12">
-      <section className="grid items-center gap-4 rounded-box bg-neutral px-6 py-8 text-neutral-content sm:px-10 sm:py-10 lg:grid-cols-[1fr_0.9fr]" aria-labelledby="filming-title">
+      <section className="grid items-center gap-8 rounded-box bg-neutral px-6 py-8 text-neutral-content sm:px-10 sm:py-12 lg:grid-cols-[1fr_0.9fr]" aria-labelledby="filming-title">
         <div>
-          <p className="font-mono text-xs font-semibold uppercase text-accent">Filming guide</p>
-          <h1 id="filming-title" className="mt-3 font-display text-6xl leading-[0.9] sm:text-7xl">How to film<br />a delivery</h1>
+
+          <h1 id="filming-title" className="mt-4 font-display text-6xl leading-[0.95] sm:text-8xl">Filming a delivery</h1>
           <p className="mt-4 max-w-md text-pretty leading-relaxed text-neutral-content/85">Film from the side so you can see the bowling arm, the ball at release and the front foot at landing.</p>
         </div>
         <div className="mx-auto w-full max-w-md"><FieldDiagram /></div>
@@ -45,9 +45,9 @@ export default function GuidePage() {
           </section>
 
           <div className="space-y-8">
-            <section className="border-l-4 border-primary bg-base-200 px-5 py-5 sm:px-6" aria-labelledby="icc-title">
+            <section className="border-y border-base-300 bg-base-200 px-5 py-5 sm:px-6" aria-labelledby="icc-title">
               <div className="space-y-3">
-                <p className="font-mono text-xs font-semibold uppercase text-primary">Official rule</p>
+
                 <h2 id="icc-title" className="scroll-mt-5 text-balance font-display text-4xl">How the ICC measures elbow extension</h2>
                 <p>The ICC rule concerns elbow extension exceeding 15° from the moment the bowling arm reaches horizontal until the ball is released. The official measurement excludes hyperextension. The elbow angle at release alone does not tell you how much it extended.</p>
                 <p className="text-base-content/75">Official testing follows the ICC’s Standard Analysis Protocols at an accredited testing centre. A single camera can distort the projected joint angle and cannot reliably identify hyperextension.</p>
@@ -57,7 +57,7 @@ export default function GuidePage() {
 
             <section className="border-t border-base-300 pt-6" aria-labelledby="interpret-title">
               <div className="space-y-3">
-                <p className="font-mono text-xs font-semibold uppercase text-primary">Reading the report</p>
+
                 <h2 id="interpret-title" className="scroll-mt-5 text-balance font-display text-4xl">How to read your review</h2>
                 <dl className="space-y-4">
                   <div><dt className="font-bold">01 · Action screen</dt><dd className="mt-1 text-pretty text-base-content/75">Niri uses your shoulder, elbow and wrist marks to calculate the elbow angle in each marked frame. It reports the largest increase from an earlier frame to a later one between arm horizontal and release. The chart joins those marks. Movement between them remains unknown. Niri treats estimates from 12° to 18° as inconclusive. If the view or event timing is uncertain, leave that box unchecked.</dd></div>

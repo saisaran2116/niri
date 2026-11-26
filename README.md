@@ -14,6 +14,10 @@ npm run dev
 
 Open http://localhost:3000. Use **Try an example** to see a real left-arm delivery with approximate event marks and two qualitative technique observations. It is pre-reviewed as **Inconclusive** because the view obscures the bowling joints.
 
+## Mobile app
+
+The React Native app supports recording or importing a clip and manually marking and revisiting the two bowling events on the phone. See the [mobile README](mobile/README.md) for Expo setup and limits.
+
 To review your own clip, open **Review studio** and choose an MP4, WebM or MOV under 30 seconds and 100 MB. Decoder support depends on the browser and codec. H.264 MP4 is a practical default. Select the bowling arm, pause and seek to the two events, and mark the visible joints if the clip supports an estimate. Add your check-in and timestamped technique notes. Files and check-in answers stay in the active tab and clear when you switch clips or reload.
 
 With the video focused, press **Space** to play or pause and **← / →** to move 0.02 seconds. Select **Preview coach report**, then **Print or save PDF** to share marked stills, technique notes and the elbow-angle chart when available. Include the player check-in only if you want it in the report.

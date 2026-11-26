@@ -16,9 +16,9 @@ export default async function AccountPage() {
 
   return (
     <main id="main" className="mx-auto w-full max-w-3xl px-5 py-10 sm:px-8 sm:py-16">
-      <section className="space-y-6 rounded-box border border-base-300 bg-base-200 p-6 sm:p-10">
+      <section className="space-y-8 border-t-2 border-primary py-8">
         <div>
-          <p className="font-mono text-xs uppercase text-primary">Niri account</p>
+
           <h1 className="mt-2 font-display text-5xl leading-none">Your account</h1>
         </div>
         <dl className="space-y-3 border-y border-base-300 py-4">
