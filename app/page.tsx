@@ -1,3 +1,4 @@
+import { CricketBall } from "../components/cricket-ball";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Play } from "lucide-react";
@@ -17,6 +18,7 @@ export default function Home() {
         </div>
       </div>
     </section>
+    <CricketBall />
     <section className="mx-auto grid max-w-7xl gap-5 px-5 py-10 sm:px-8 md:grid-cols-2 md:py-16">
       <h2 className="font-display text-4xl sm:text-5xl">Before you bowl</h2>
       <div><p className="max-w-xl leading-relaxed">Set your phone on a steady support on the bowling-arm side. Keep the shoulder, elbow, wrist and ball in view through release. Your clip stays in your browser.</p><Link className="mt-3 inline-flex min-h-11 items-center gap-2 font-bold text-primary" href="/guide">Read the filming guide <ArrowRight size={16}/></Link></div>

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-theme="niri">
-      <body className="flex min-h-dvh flex-col antialiased">
+      <body className="flex min-h-svh flex-col antialiased">
         <a href="#main" className="btn btn-primary sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-30">Skip to content</a>
         <header className="border-b border-base-300 bg-base-200">
           <div className="navbar mx-auto min-h-16 max-w-7xl flex-wrap justify-between gap-3 px-5 py-3 sm:px-8">

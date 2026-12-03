@@ -46,7 +46,10 @@
 }
 
 .eyebrow { display: flex; align-items: center; gap: 0.625rem; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; }
-html { scroll-padding-top: 6rem; }
+html {
+  scroll-padding-top: 6rem;
+  overscroll-behavior-y: none;
+}
 h1, h2, h3 { text-wrap: balance; }
 @utility btn { font-weight: 700; box-shadow: none; }
 :focus-visible {
@@ -76,4 +79,25 @@ video { color-scheme: dark; }
     page: coach-report;
     background: white;
   }
+}
+
+.account-shade {
+  background: linear-gradient(90deg, rgb(24 5 9 / 78%), rgb(24 5 9 / 45%) 40%, transparent 70%);
+}
+.account-scene .input {
+  background: rgb(45 16 22 / 94%);
+  color: #fff7ec;
+  border-color: #a77f83;
+}
+.account-scene .input:focus-visible { outline-color: #ffcabd; }
+.account-scene button[aria-controls="auth-password"],
+.account-scene #password-hint { color: #e3c6c7; }
+.account-scene button[type="submit"] {
+  background: #fff1e2;
+  color: #53131f;
+  border-color: transparent;
+}
+.account-scene button[type="submit"]:hover { background: #ffdbc8; }
+@media (max-width: 767px) {
+  .account-shade { background: rgb(27 6 11 / 84%); }
 }

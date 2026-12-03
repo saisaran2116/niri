@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
@@ -13,28 +14,29 @@ export async function AccountEntry({ mode }: { mode: "login" | "signup" }) {
   const signup = mode === "signup";
   const title = signup ? "Create your account" : "Sign in to Niri";
   return (
-    <main id="main" className="grid flex-1 place-items-center px-4 py-8 sm:px-6 sm:py-12">
-      <div className="w-full max-w-md">
-        <section aria-labelledby="auth-title" className="grid overflow-hidden rounded-box border border-base-300 bg-base-200">
-          <div className="px-6 pt-7 sm:px-9 sm:pt-9">
-            <h1 id="auth-title" className="font-display text-5xl">{title}</h1>
-          </div>
-          <div className="px-6 pb-8 pt-5 sm:px-9 sm:pb-9">
-            {auth ? <AuthForm mode={mode} /> : <p role="status" className="text-sm">Accounts are unavailable right now. You can still open the review studio as a guest.</p>}
-          {auth && <div className="mt-6 border-t border-base-300 pt-5 text-sm">
-            {signup ? "Already have an account?" : "New to Niri?"}{" "}
-            <Link className="link link-hover inline-flex min-h-9 items-center font-bold text-primary" href={signup ? "/login" : "/sign-up"}>
-              {signup ? "Sign in" : "Create an account"}
-            </Link>
-          </div>}
-          </div>
-        </section>
-        <div className="mt-4 text-center">
-          <Link href="/analyze" className="btn btn-ghost min-h-11 gap-2 text-sm">Continue as a guest <ArrowUpRight size={16} aria-hidden="true" /></Link>
-          <p className="mt-1 flex items-center justify-center gap-2 text-xs text-base-content/75">
-            <LockKeyhole size={14} className="shrink-0" aria-hidden="true" /> Your video and review notes stay in this tab.
+    <main id="main" className="account-scene relative isolate flex flex-1 items-center overflow-hidden bg-[#260a0e] text-[#fff7ec]">
+      <Image src="/media/account-cricket-ball.webp" alt="" fill priority sizes="100vw"
+        className="-z-20 object-cover object-[68%_center] md:object-contain md:object-right" />
+      <div aria-hidden="true" className="account-shade absolute inset-0 -z-10" />
+      <div className="mx-auto w-full max-w-7xl px-5 py-6 sm:px-8">
+      <section aria-labelledby="auth-title" className="w-full max-w-md md:min-h-[33rem]">
+        <h1 id="auth-title" className="font-display text-balance text-[clamp(2.5rem,4vw,3.5rem)] leading-none">{title}</h1>
+        {auth && <p className="mt-2 mb-5 text-sm text-white/80">
+          {signup ? "Already have an account?" : "New to Niri?"}{" "}
+          <Link className="font-bold text-white underline underline-offset-4" href={signup ? "/login" : "/sign-up"}>
+            {signup ? "Sign in" : "Create an account"}
+          </Link>
+        </p>}
+        {auth ? <AuthForm mode={mode} /> : <p role="status" className="mt-6">Accounts are unavailable right now. You can still open the review studio as a guest.</p>}
+        <div className="mt-4 border-t border-white/25 pt-2">
+          <Link href="/analyze" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold">
+            Continue as a guest <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
+          <p className="mt-1 flex items-start gap-2 text-xs leading-relaxed text-white/75">
+            <LockKeyhole size={14} className="mt-0.5 shrink-0" aria-hidden="true" /> Your video and review notes stay in this tab.
           </p>
         </div>
+      </section>
       </div>
     </main>
   );
